@@ -8,6 +8,10 @@ public class Decepticon extends Transformer{
         this.eyeColor = "red";
         this.kindness = false;
     }
+    // СЕТТЕР для изменения kindness
+    public void setKindness(boolean kindness) {
+        this.kindness = kindness;
+    }
     public void transform() {
         System.out.println(name + " трансформируется в наземный транспорт, воздушный транспорт, оружие или технику");
     }
